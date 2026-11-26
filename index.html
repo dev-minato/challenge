@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <div>
+    <form action="">
+        <label for="email-lable">Enter your Email:</label>
+        <input type="email" id="email">
+        <label for="email-lable">Enter your Phone Number:</label>
+        <input type="text" id="phone">
+        <label for="email-lable">Enter your Password:</label>
+        <input type="password" id="pass">
+        <input type="button" value="Submit" onclick="saveData()">
+    </form>
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/axios@1.20.0/dist/axios.min.js"></script>
+<script>
+    
+    function saveData(){
+        const email = document.getElementById("email").value;
+        const phone = document.getElementById("phone").value;
+        const pass = document.getElementById("pass").value;
+        payload = {
+            email: email,
+            phone: phone,
+            pass: pass
+        }
+        const res = axios.post("", payload);
+        console.log(res)
+
+        console.log(email, phone, pass)
+    }
+</script>
+</html>

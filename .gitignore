@@ -1,0 +1,7 @@
+backend/.env
+backend/.venv
+backend/config/__pycache__
+backend/operations/__pycache__
+backend/operations/migrations
+
+backend/db.sqlite3
